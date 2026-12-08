@@ -69,6 +69,8 @@ footer a{color:#f2c9bd}
 .wide{overflow-x:auto}
 .wide table{min-width:560px}
 </style>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="map.css">
 </head>
 <body>
 <header class="hero">
@@ -119,6 +121,8 @@ footer a{color:#f2c9bd}
 <section id="route">
 <h2>Day-by-day route</h2>
 <p class="small">Miles are estimates from a routing service plus published road distances, rounded. Dirt slows everyone down, so dirt days are kept short. Early-June snow outlook for each dirt road is in the next section.</p>
+<div class="rm" data-src="route.geojson"></div>
+<noscript><p class="small">The interactive route map needs JavaScript. Route: Edmond to Albuquerque to Moab, then the Moab and Telluride loops.</p></noscript>
 <ol class="tl">
 <li><div class="d">Day 1 · Sat Jun 5</div><h3>Edmond to Albuquerque</h3><p><strong>~557 mi, interstate.</strong> A long drive day with the truck and trailer.</p><div class="stay"><b>Night in Albuquerque:</b> The Imperial <span class="alt">· 3 king rooms</span></div></li>
 
@@ -261,5 +265,7 @@ footer a{color:#f2c9bd}
 <div style="margin-top:8px">Sources: <a href="https://www.nps.gov/cany/planyourvisit/fees.htm" rel="noopener">NPS Canyonlands fees</a> · <a href="https://www.visittelluride.com" rel="noopener">Visit Telluride</a> · <a href="https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals" rel="noopener">NOAA climate normals</a> · <a href="https://www.booking.com" rel="noopener">Booking.com</a> · <a href="https://gasprices.aaa.com/state-gas-price-averages/" rel="noopener">AAA gas prices</a></div>
 </footer>
 
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="map.js"></script>
 </body>
 </html>
